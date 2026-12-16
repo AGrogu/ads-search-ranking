@@ -1,0 +1,17 @@
+{
+  "recipe": {
+    "soft_transform": "range",
+    "xe_transform": "range",
+    "xe_weight": 0.5,
+    "score3": 0.297117256763725,
+    "baseline3": 0.29701980248857673,
+    "score4": 0.3025872036711403,
+    "baseline4": 0.3015511683126041,
+    "pooled": 0.2999540018279111
+  },
+  "csv_pairs": 979632,
+  "test_queries": 29368,
+  "all_scores_finite": true,
+  "all_packed_top10_match": true,
+  "packed_sha256": "01d263d5c9dfb7a04083e8daf3c71938d58f1bcea0cd6c41381b29fbf37c093e"
+}

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+/data/*
+!/data/.gitkeep
+/work/
+/generated/
+*.pkl
+*.csv.gz
+/linear-results/
+/boost-results/

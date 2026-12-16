@@ -1,0 +1,32 @@
+[
+  {
+    "soft_transform": "range",
+    "xe_transform": "range",
+    "xe_weight": 0.5,
+    "score3": 0.297117256763725,
+    "baseline3": 0.29701980248857673,
+    "score4": 0.3025872036711403,
+    "baseline4": 0.3015511683126041,
+    "pooled": 0.2999540018279111
+  },
+  {
+    "soft_transform": "normal_rank",
+    "xe_transform": "normal_rank",
+    "xe_weight": 0.5,
+    "score3": 0.29709674214676385,
+    "baseline3": 0.29701980248857673,
+    "score4": 0.30223686249476106,
+    "baseline4": 0.3015511683126041,
+    "pooled": 0.29976243731223917
+  },
+  {
+    "soft_transform": "log_z",
+    "xe_transform": "z",
+    "xe_weight": 0.5,
+    "score3": 0.29708506266365287,
+    "baseline3": 0.29701980248857673,
+    "score4": 0.30263976208411636,
+    "baseline4": 0.3015511683126041,
+    "pooled": 0.29996576085519766
+  }
+]
